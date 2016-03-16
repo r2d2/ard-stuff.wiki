@@ -20,6 +20,8 @@ Idea is then the following :
 - Do whatever needed after wakeup
 - Configure the interrupt pin back a input, the capacitor will start charging again.
 
+![low power description](https://github.com/r2d2/ard-stuff/blob/master/doc/ard-dht-lowpower.png)
+
 Choose the right R*C pair will change the interrupt frequency. 
 
 With high value of R*C pair, you will be able to reach long sleep period, optimizing the power consumption.
