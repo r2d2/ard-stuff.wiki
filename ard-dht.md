@@ -10,7 +10,7 @@ https://github.com/markruys/arduino-DHT
 
 ## Low consumption trick
 
-Looking for a consumption optimisation for my ATMega328p, it appeared that lowering the consumption is achieved when the MCU is is deep power down. 
+Looking for a consumption optimisation for my ATMega328p, it appeared that lowering the consumption is achieved when the MCU is in deep power down. 
 In this state, the only way to wake up the device is to use an external interrupt.
 
 Idea is then the following :
